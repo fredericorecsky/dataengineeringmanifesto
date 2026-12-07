@@ -1,5 +1,7 @@
 # The Data Engineering Manifesto
 
+_We are uncovering better ways of engineering data by working from the data, not hammering it to fit the frameworks, and by helping others do it._
+
 Through this work we have come to value:
 
 1. **Data and its transformations** over framework-imposed stages.
