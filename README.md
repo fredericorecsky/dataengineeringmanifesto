@@ -1,3 +1,8 @@
+---
+layout: default
+title: The Data Engineering Manifesto
+---
+
 # The Data Engineering Manifesto
 
 _We are uncovering better ways of engineering data by working from the data, not hammering it to fit the frameworks, and by helping others do it._
@@ -10,5 +15,6 @@ Through this work we have come to value:
 4. **Derivations with declared limits** over derivations with hidden inputs.
 5. **Small primitive operations** over monolithic transformations.
 
-That is, while there is value in the items on the right,
-we value the items on the left more.
+That is, while there is value in the items on the right, we value the items on the left more.
+
+*The format of this manifesto is inspired by the [Agile Manifesto](https://agilemanifesto.org/).*
