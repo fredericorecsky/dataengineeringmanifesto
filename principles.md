@@ -66,3 +66,5 @@ Useful means the data arrives healthy with the proper conditions of use, classif
 ---
 
 *We do not hide our heavy inspiration: the [Agile Manifesto](https://agilemanifesto.org) showed that a short list of values and principles can steer a whole discipline away from its own dogmas. This is our attempt to do the same for data engineering.*
+
+
