@@ -18,6 +18,6 @@ Through this work we have come to value:
 
 That is, while there is value in the items on the right, we value the items on the left more.
 
-Read the principles that follow from these values: [Our Data Engineering Principles](/principles/)
+Read the principles that follow from these values: [Our Data Engineering Principles](/principles)
 
 *The format of this manifesto is inspired by the [Agile Manifesto](https://agilemanifesto.org/).*
